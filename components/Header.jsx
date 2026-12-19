@@ -5,8 +5,9 @@ import { motion } from "motion/react"
 
 const Header = () => {
   return (
-    <div className='w-11/12 max-w-3xl text-center mx-auto h-screen flex flex-col
-    items-center justify-center gap-4'>
+    <section id="top" className='relative w-full h-screen overflow-hidden'>
+      <div className='w-11/12 max-w-3xl text-center mx-auto h-full flex flex-col
+      items-center justify-center gap-4'>
           <motion.div
           initial={{scale: 0}}
           whileInView={{scale: 1}}
@@ -18,15 +19,15 @@ const Header = () => {
          initial={{y: -20, opacity: 0}}
           whileInView={{y: 0, opacity: 1}}
           transition={{duration: 0.6, delay: 0.3}}
-        className='flex items-end gap-2 text-xl md:text-2xl mb-3'>
-                Hi! I'm Olumide Victor <Image src={assets.hand_icon} alt=''
+        className='flex items-end gap-2 text-xl md:text-2xl mb-3 text-black dark:text-white'>
+                Hi! I&apos;m Olumide Victor <Image src={assets.hand_icon} alt=''
                 className='w-6' />
         </motion.h3>
         <motion.h1
           initial={{y: -30, opacity: 0}}
           whileInView={{y: 0, opacity: 1}}
           transition={{duration: 0.8, delay: 0.5}}
-        className='text-3xl sm:text-6xl lg:text-[66px]'>
+        className='text-3xl sm:text-6xl lg:text-[66px] text-black dark:text-white'>
             Frontend web developer based in Lagos.
         </motion.h1>
 
@@ -34,7 +35,7 @@ const Header = () => {
          initial={{opacity: 0}}
           whileInView={{opacity: 1}}
           transition={{duration: 0.6, delay: 0.7}}
-        className='max-w-2xl mx-auto'>
+        className='max-w-2xl mx-auto text-black dark:text-white'>
           I am a frontend developer from Idanre, Nigeria with 4 years of experience,
            and I am still improving my programming skills.
         </motion.p>
@@ -61,7 +62,8 @@ const Header = () => {
               My resume <Image src={assets.download_icon} alt=''className='w-4'/>
           </motion.a>
         </div>
-    </div>
+      </div>
+    </section>
   )
 }
 

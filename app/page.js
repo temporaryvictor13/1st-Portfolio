@@ -7,6 +7,8 @@ import Work from "@/components/Work";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import { useEffect, useState } from "react";
+import Image from "next/image";
+import { assets } from "@/assets/assets";
 
 export default function Home() {
 
@@ -40,14 +42,26 @@ export default function Home() {
   },[isDarkMode, themeLoaded])
 
   return (
-   <>
-   <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
-   <Header isDarkMode={isDarkMode}/>
-   <About isDarkMode={isDarkMode}/>
-   <Services isDarkMode={isDarkMode}/>
-   <Work isDarkMode={isDarkMode}/>
-   <Contact isDarkMode={isDarkMode}/>
-   <Footer isDarkMode={isDarkMode}/>
-   </>
+   <main className="relative isolate min-h-screen text-black dark:text-white">
+     <div className="fixed inset-0 z-0">
+       <Image
+         src={isDarkMode ? assets.background_dark : assets.background_light}
+         alt=""
+         fill
+         priority
+         sizes="100vw"
+         className="object-cover"
+       />
+     </div>
+     <div className="relative z-10">
+       <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+       <Header isDarkMode={isDarkMode}/>
+       <About isDarkMode={isDarkMode}/>
+       <Services isDarkMode={isDarkMode}/>
+       <Work isDarkMode={isDarkMode}/>
+       <Contact isDarkMode={isDarkMode}/>
+       <Footer isDarkMode={isDarkMode}/>
+     </div>
+   </main>
   );
 }

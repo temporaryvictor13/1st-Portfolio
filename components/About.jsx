@@ -57,15 +57,15 @@ const About = ({isDarkMode}) => {
                   index)=>(
                     <motion.li
                     whileHover={{scale: 1.05}}
-                    className='border-[0.5px] border-gray-400
+                    className='group bg-white text-[#241329] border-[0.5px] border-gray-400
                     rounded-xl p-6 cursor-pointer hover:bg-lightHover
                     hover:-translate-y-1 duration-500 
-                    hover:shadow-[4px_4px_0_#000] dark:border-white dark:hover:shadow-white dark:hover:bg-darkHover/50' 
+                    hover:shadow-[4px_4px_0_#000] dark:bg-[#4B1770] dark:text-white dark:border-[#6D2BA0] dark:hover:bg-[#4B1770] dark:hover:text-white dark:hover:shadow-white' 
                     key={index}>
                       <Image src={isDarkMode ? iconDark : icon} alt={title} className='w-7
                       mt-3'/>
-                      <h3 className='my-4 font-semiboldtext-gray-700 dark:text-white'>{title}</h3>
-                      <p className='text-gray-600 dark:text-white/80 text-sm'>{description}</p>
+                      <h3 className='my-4 font-semibold text-[#241329] dark:text-white'>{title}</h3>
+                      <p className='text-[#241329] dark:text-white text-sm'>{description}</p>
                     </motion.li>
                   ))}
               </motion.ul>

@@ -3,7 +3,7 @@ import Image from 'next/image'
 import React from 'react'
 import { motion } from "motion/react"
 
-const Work = (isDarkMode) => {
+const Work = ({ isDarkMode }) => {
   return (
     <motion.div 
         initial={{opacity: 0}}
@@ -65,8 +65,8 @@ const Work = (isDarkMode) => {
             initial={{opacity: 0}}
             whileInView={{opacity: 1}}
             transition={{duration: 0.5, delay: 1.1}}
-        href='' className='w-max flex items-center justify-center gap-2 text-gray-700 dark:text-white border-[0.5px] border-gray-700 rounded-full py-3 px-10 mx-auto my-20 hover:bg-lightHover duration-500 dark:border-white dark:hover:bg-darkHover'>
-            Show more <Image src={isDarkMode ? assets.right_arrow_bold : assets.right_arrow_bold_dark} alt='Right arrow' className='w-5' />
+        href='' className='w-max flex items-center justify-center gap-2 bg-white text-[#241329] border-[0.5px] border-gray-700 rounded-full py-3 px-10 mx-auto my-20 hover:bg-[#f7f0e8] duration-500 dark:bg-[#4B1770] dark:text-[#FFF4D6] dark:border-[#FFF4D6]/70 dark:hover:bg-[#371052]'>
+            Show more <Image src={isDarkMode ? assets.right_arrow_bold_dark : assets.right_arrow_bold} alt='Right arrow' className='w-5' />
         </motion.a>
 
     </motion.div>

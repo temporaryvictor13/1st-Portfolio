@@ -43,10 +43,10 @@ const Services = () => {
             <motion.div 
                 whileHover={{scale: 1.05}}
             key={index}
-            className='border border-gray-400 rounded-lg px-8 py-12 hover:shadow-[4px_4px_0_#000] cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500 dark:hover:bg-darkHover dark:hover:shadow-white'>
+            className='group bg-white text-[#241329] border border-gray-400 rounded-lg px-8 py-12 hover:shadow-[4px_4px_0_#000] cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500 dark:bg-[#4B1770] dark:text-white dark:border-[#6D2BA0] dark:hover:bg-[#4B1770] dark:hover:text-white dark:hover:shadow-white'>
                 <Image src={icon} alt='' className='w-10'/>
-                <h3 className='text-lg my-4 text-gray-700 dark:text-white '>{title}</h3>
-                <p className='text-sm text-gray-600 dark:text-white/80 leading-5'>
+                <h3 className='text-lg my-4 text-[#241329] dark:text-white'>{title}</h3>
+                <p className='text-sm text-[#241329] dark:text-white leading-5'>
                     {description}
                 </p>
                 <a href={link} className='flex items-center gap-2 text-sm mt-5'>
